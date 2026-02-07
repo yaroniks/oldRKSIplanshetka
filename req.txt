@@ -1,0 +1,5 @@
+pyTelegramBotAPI
+openpyxl
+pymysql
+pytz
+discord.py
